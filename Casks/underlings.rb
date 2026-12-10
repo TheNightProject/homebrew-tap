@@ -1,6 +1,6 @@
 cask "underlings" do
-  version "1.7.0"
-  sha256 "e17c72728f6909852a46f5e4efdc0215296a9bb162c41db04e595e5ba74ab1b0"
+  version "1.7.1"
+  sha256 "b32e0b71e3a54a3fba298c4735395e180aa841276759e73124ed560d5dee74c6"
 
   url "https://github.com/TheNightProject/underlings/releases/download/v#{version}/Underlings-#{version}-arm64.zip"
   name "Underlings"
